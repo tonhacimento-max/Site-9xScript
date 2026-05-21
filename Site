@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>9xScripts</title>
+
+<meta name="description" content="Hub oficial da 9xScripts com scripts atualizados para Roblox.">
+<meta property="og:title" content="9xScripts">
+<meta property="og:description" content="Hub oficial da 9xScripts com scripts atualizados para Roblox.">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:radial-gradient(circle at top,#3a0000,#090909 45%,#000);
+    color:white;
+}
+
+header{
+    background:linear-gradient(90deg,#600000,#d40000,#600000);
+    padding:22px;
+    text-align:center;
+    font-size:34px;
+    font-weight:900;
+    box-shadow:0 0 30px rgba(255,0,0,.5);
+    text-shadow:0 0 15px #ff0000;
+}
+
+.hero{
+    text-align:center;
+    padding:60px 20px 40px;
+}
+
+.badge{
+    display:inline-block;
+    background:#ff2222;
+    color:white;
+    padding:8px 18px;
+    border-radius:999px;
+    font-weight:bold;
+    margin-bottom:18px;
+    box-shadow:0 0 20px rgba(255,0,0,.8);
+}
+
+.hero h1{
+    color:#ff3b3b;
+    margin-bottom:10px;
+    font-size:42px;
+    text-shadow:0 0 20px rgba(255,0,0,.7);
+}
+
+.hero p{
+    color:#ddd;
+    margin-bottom:25px;
+    font-size:17px;
+}
+
+.top-buttons{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:14px;
+}
+
+.link-btn{
+    text-decoration:none;
+}
+
+.link-btn button{
+    width:230px;
+    box-shadow:0 0 20px rgba(255,255,255,.12);
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+    padding:25px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(290px,1fr));
+    gap:24px;
+}
+
+.card{
+    background:rgba(18,18,18,.92);
+    border:1px solid rgba(255,0,0,.5);
+    border-radius:20px;
+    padding:24px;
+    transition:.25s;
+    box-shadow:0 0 25px rgba(255,0,0,.15);
+}
+
+.card:hover{
+    transform:translateY(-6px);
+    border-color:#ff2222;
+    box-shadow:0 0 35px rgba(255,0,0,.35);
+}
+
+.card-img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    border-radius:12px;
+    margin-bottom:15px;
+    border:1px solid rgba(255,0,0,.4);
+    box-shadow:0 0 15px rgba(255,0,0,.25);
+}
+
+.card h3{
+    color:#ff4d4d;
+    margin-bottom:10px;
+    font-size:21px;
+}
+
+.card p{
+    color:#d6d6d6;
+    margin-bottom:15px;
+}
+
+.script{
+    background:#030303;
+    padding:12px;
+    border-radius:12px;
+    font-size:12px;
+    word-break:break-all;
+    color:#ff7777;
+    border:1px solid #330000;
+}
+
+button{
+    width:100%;
+    border:none;
+    color:white;
+    padding:13px;
+    border-radius:12px;
+    cursor:pointer;
+    font-weight:900;
+    transition:.2s;
+}
+
+button:hover{
+    transform:scale(1.03);
+}
+
+footer{
+    text-align:center;
+    padding:25px;
+    margin-top:45px;
+    border-top:1px solid rgba(255,0,0,.25);
+    color:#aaa;
+}
+</style>
+</head>
+<body>
+
+<script>
+const CONFIG = {
+    NomeDoHub: "9xScripts",
+
+    Titulo: "🔥 Hub Oficial 9xScripts 🔥",
+
+    Descricao: "Scripts de Roblox atualizados, rápidos e fáceis de usar.",
+
+    Discord: "https://discord.gg/MKdKvXUGjJ",
+
+    YouTube: "https://www.youtube.com/@9xScripts",
+
+    Scripts: [
+        {
+            Nome:"👊 Cobra Kai Karatê 🥋",
+            Descricao:"Panel V3 | Atualizado",
+            Imagem:"https://media.discordapp.net/attachments/875243141958103073/1504643778936307742/ChatGPT_Image_14_de_mai._de_2026_21_36_53.png?ex=6a0fa537&is=6a0e53b7&hm=dc72549d3807bdf3a6814eec9cde5247944b36b421173bb68f4d9353d80f145f&=&format=webp&quality=lossless&width=1372&height=772",
+            Link:'loadstring(game:HttpGet("https://tinyurl.com/Hub-v3-9xScripts"))()'
+        },
+        {
+            Nome:"🏛️ Karatê de Ro-Kai 🥋",
+            Descricao:"Panel V1",
+            Imagem:"https://media.discordapp.net/attachments/1506425326031601766/1506833789459103824/noFilter_2.webp?ex=6a0fb3d3&is=6a0e6253&hm=187b278a8f4c24ebef5424f38b9acee2069abcf65dbef4fd0d7f12a531b94c2f&=&format=webp",
+            Link:'loadstring(game:HttpGet("https://tinyurl.com/Hub-v1-rokai"))()'
+        }
+    ]
+};
+
+document.write(`
+<header>${CONFIG.NomeDoHub}</header>
+
+<div class="hero">
+    <div class="badge">SITE OFICIAL</div>
+
+    <h1>${CONFIG.Titulo}</h1>
+
+    <p>${CONFIG.Descricao}</p>
+
+    <div class="top-buttons">
+        <a class="link-btn" href="${CONFIG.Discord}" target="_blank">
+            <button style="background:#5865F2;">
+                💬 Discord Oficial
+            </button>
+        </a>
+
+        <a class="link-btn" href="${CONFIG.YouTube}" target="_blank">
+            <button style="background:#FF0000;">
+                ▶️ Canal YouTube
+            </button>
+        </a>
+    </div>
+</div>
+
+<div class="container">
+    <div class="grid" id="cards"></div>
+</div>
+
+<footer>
+© 2026 9xScripts. Todos os direitos reservados.
+</footer>
+`);
+
+window.onload = () => {
+    let html = "";
+
+    CONFIG.Scripts.forEach((s) => {
+        html += `
+        <div class="card">
+
+            <img class="card-img" src="${s.Imagem}" alt="${s.Nome}">
+
+            <h3>${s.Nome}</h3>
+
+            <p>${s.Descricao}</p>
+
+            <div class="script">
+                ${s.Link}
+            </div>
+
+        </div>
+        `;
+    });
+
+    document.getElementById("cards").innerHTML = html;
+};
+</script>
+
+</body>
+</html>
